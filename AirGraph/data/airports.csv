@@ -1,0 +1,48 @@
+airport_code,airport_name,city,country,latitude,longitude,airport_type
+DEL,Indira Gandhi International Airport,New Delhi,India,28.5665,77.1031,International
+BOM,Chhatrapati Shivaji International Airport,Mumbai,India,19.0887,72.8679,International
+BLR,Bengaluru International Airport,Bengaluru,India,13.1979,77.7063,International
+MAA,Chennai International Airport,Chennai,India,12.99,80.1693,International
+CCU,Netaji Subhash Chandra Bose International Airport,Kolkata,India,22.6547,88.4467,International
+HYD,Rajiv Gandhi International Airport,Hyderabad,India,17.2313,78.4299,International
+AMD,Sardar Vallabhbhai Patel International Airport,Ahmedabad,India,23.0772,72.6347,International
+PNQ,Pune Airport,Pune,India,18.5821,73.9197,International
+GOI,Dabolim Airport,Vasco da Gama,India,15.3808,73.8314,International
+COK,Cochin International Airport,Cochin,India,10.152,76.4019,International
+JAI,Jaipur International Airport,Jaipur,India,26.8242,75.8122,International
+LKO,Chaudhary Charan Singh International Airport,Lucknow,India,26.7606,80.8893,International
+IXC,Chandigarh Airport,Chandigarh,India,30.6735,76.7885,International
+PAT,Lok Nayak Jayaprakash Airport,Patna,India,25.5913,85.088,Domestic
+GAU,Lokpriya Gopinath Bordoloi International Airport,Guwahati,India,26.1061,91.5859,International
+IXR,Birsa Munda Airport,Ranchi,India,23.3143,85.3217,Domestic
+VNS,Lal Bahadur Shastri Airport,Varanasi,India,25.4524,82.8593,International
+IDR,Devi Ahilyabai Holkar Airport,Indore,India,22.7218,75.8011,Domestic
+NAG,Dr. Babasaheb Ambedkar International Airport,Nagpur,India,21.0922,79.0472,International
+TRV,Trivandrum International Airport,Trivandrum,India,8.4821,76.9201,International
+BBI,Biju Patnaik Airport,Bhubaneswar,India,20.2444,85.8178,International
+RPR,Raipur Airport,Raipur,India,21.1804,81.7388,Domestic
+IXB,Bagdogra Airport,Siliguri,India,26.6812,88.3286,International
+IXM,Madurai Airport,Madurai,India,9.8345,78.0934,International
+VTZ,Vishakhapatnam Airport,Visakhapatnam,India,17.7212,83.2245,International
+IXA,Agartala Airport,Agartala,India,23.887,91.2404,Domestic
+IXJ,Jammu Airport,Jammu,India,32.6891,74.8374,Domestic
+SXR,Sheikh ul Alam Airport,Srinagar,India,33.9871,74.7742,Domestic
+IXL,Leh Kushok Bakula Rimpochee Airport,Leh,India,34.1359,77.5465,Domestic
+ATQ,Sri Guru Ram Dass Jee International Airport,Amritsar,India,31.7096,74.7973,International
+UDR,Maharana Pratap Airport,Udaipur,India,24.6177,73.8961,Domestic
+DED,Dehradun Airport,Dehradun,India,30.1897,78.1803,Domestic
+IXZ,Vir Savarkar International Airport,Port Blair,India,11.6412,92.7297,Domestic
+STV,Surat Airport,Magdalla,India,21.1141,72.7418,International
+BHO,Raja Bhoj International Airport,Bhopal,India,23.2875,77.3374,Domestic
+DXB,Dubai International Airport,Dubai,United Arab Emirates,25.2528,55.3644,International
+SIN,Changi International Airport,Singapore,Singapore,1.3502,103.994,International
+LHR,London Heathrow,London,United Kingdom,51.4706,-0.4619,International
+JFK,New York John F. Kennedy International Airport,New York,United States,40.6398,-73.7789,International
+BKK,Suvarnabhumi Bangkok International Airport,Bangkok,Thailand,13.6811,100.747,International
+KTM,Tribhuvan International Airport,Kathmandu,Nepal,27.6966,85.3591,International
+DAC,Hazrat Shahjalal International Airport,Dhaka,Bangladesh,23.8433,90.3978,International
+CMB,Bandaranaike International Airport,Colombo,Sri Lanka,7.1808,79.8841,International
+AGX,Agatti Airport,Agatti Island,India,10.8237,72.176,Domestic
+HJR,Khajuraho Airport,Khajuraho,India,24.8172,79.9186,Domestic
+TIR,Tirupati Airport,Tirupati,India,13.6325,79.5433,Domestic
+GAY,Gaya Airport,Gaya,India,24.7443,84.9512,International
